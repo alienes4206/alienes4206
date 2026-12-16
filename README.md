@@ -2,7 +2,7 @@
 
 <img src="banner.svg" width="100%" alt="Ali Enes: bug'ların üzerinden zıplayan pikselli robot oyunu">
 
-<img src="kart.svg" width="100%" alt="Oyuncu: Ali Enes Karpuzcu. Sınıf: C çırağı. Silah: printf(). Görev: her gün farklı bir şey.">
+<img src="oyuncu.svg" width="100%" alt="Oyuncu: Ali Enes Karpuzcu. Sınıf: C çırağı. Silah: printf(). Görev: her gün farklı bir şey.">
 
 <img src="gorevler.svg" width="100%" alt="Haftalık görevler: her gün farklı bir şey. Pazartesi yeni bir C konusu, salı küçük bir program, çarşamba kod temizliği, perşembe farklı bir çözüm, cuma kod okuma, cumartesi eğlence, pazar dinlenme.">
 
