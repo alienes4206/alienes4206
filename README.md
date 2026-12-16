@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="robot.svg" width="100%" alt="Ali Enes: gece şehrinde koşan ve zıplayan pikselli robot">
+<img src="oyun.svg" width="100%" alt="Ali Enes: neon şehirde koşan, engellerin üzerinden zıplayıp altın toplayan pikselli robot">
 
 <img src="profil-karti.svg" width="100%" alt="Kimlik kartı. Ad: Ali Enes Karpuzcu. Bölüm: Yazılım Geliştirme. Görev: her gün yeni bir şey.">
 
